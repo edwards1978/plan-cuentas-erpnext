@@ -1,0 +1,16 @@
+Aviso de terceros
+=================
+
+La plantilla VEN-NIF incluida en este repositorio deriva de la localización
+l10n_ve de Odoo (VEN-NIF de 6 dígitos, commit 84a6080), distribuida bajo la
+GNU Lesser General Public License, versión 3.0.
+
+Archivos afectados:
+
+  - js/templates.js (objeto TEMPLATES.vennif)
+  - tests/fixtures/ve_ven_nif.json
+
+Se incluye una copia de la licencia en third-party/LGPL-3.0.txt.
+
+El resto del código de este repositorio no tiene una licencia de uso explícita;
+todos los derechos reservados salvo que se acuerde otra cosa.

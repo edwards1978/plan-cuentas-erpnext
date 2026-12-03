@@ -6,6 +6,8 @@ DocType `Account` de ERPNext v15, sin instalar ERPNext ni depender de un servido
 Es un HTML + CSS + JavaScript sin frameworks, sin dependencias y sin conexión: se puede abrir con
 doble clic o servir desde cualquier carpeta.
 
+[![Pruebas](https://github.com/edwards1978/plan-cuentas-erpnext/actions/workflows/tests.yml/badge.svg)](https://github.com/edwards1978/plan-cuentas-erpnext/actions/workflows/tests.yml)
+
 ![Vista principal del editor](docs/preview.png)
 
 ## Inicio rápido
@@ -17,7 +19,7 @@ doble clic o servir desde cualquier carpeta.
 También puedes servirlo localmente:
 
 ```bash
-cd /home/edwards/Proyectos/ERPNext/plan-cuentas
+cd plan-cuentas
 python3 -m http.server 8080
 # http://127.0.0.1:8080
 ```
@@ -186,8 +188,8 @@ resolver los padres.
 | VEN-NIF | 256 | Plan venezolano de 6 dígitos, 83 grupos y 173 cuentas de mayor. |
 
 La plantilla **VEN-NIF** deriva de la localización `l10n_ve` de Odoo (VEN-NIF de 6 dígitos, licencia
-**LGPL-3**, commit `84a6080`) y de la conversión a ERPNext mantenida en el workspace de desarrollo
-original (`venif/`). Incluye las
+**LGPL-3**, commit `84a6080`) y de la conversión a ERPNext incluida en este repositorio. La fuente
+original y el script de conversión no se incluyen aquí. La plantilla incluye las
 cuentas de enlace que ERPNext necesita (apertura, bienes recibidos no facturados, valoración de
 inventario/activos, castigos y disposición de activos). **Debe revisarla el contador** antes de
 usarla con datos reales, especialmente códigos, nombres y cuentas por defecto.
@@ -270,6 +272,14 @@ Cubren, entre otras cosas:
 ## Créditos
 
 - Tipos de cuenta y estructura del DocType `Account`: ERPNext v15 (GPLv3).
-- Plantilla VEN-NIF: localización `l10n_ve` de Odoo (LGPL-3) y conversión propia documentada en
-  el workspace de desarrollo (`venif/`).
+- Plantilla VEN-NIF: localización `l10n_ve` de Odoo (LGPL-3) y conversión propia incluida en este
+  repositorio; la fuente original no se incluye.
 - La aplicación no incluye librerías de terceros.
+
+## Licencias
+
+- El código de la aplicación se publica sin una licencia de uso explícita; todos los derechos
+  reservados salvo que se acuerde otra cosa.
+- La plantilla VEN-NIF (`js/templates.js`, objeto `TEMPLATES.vennif`) y su fixture de pruebas
+  (`tests/fixtures/ve_ven_nif.json`) se distribuyen bajo **LGPL-3.0**. Consulta [NOTICE](NOTICE) y
+  la copia de la licencia en [third-party/LGPL-3.0.txt](third-party/LGPL-3.0.txt).
