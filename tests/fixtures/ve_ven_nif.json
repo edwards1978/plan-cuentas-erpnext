@@ -1,0 +1,949 @@
+{
+  "country_code": "ve",
+  "name": "Venezuela VEN-NIF",
+  "tree": {
+    "ACTIVO": {
+      "root_type": "Asset",
+      "account_number": "1",
+      "Efectivo y Equivalentes": {
+        "account_number": "10",
+        "Fondos por Conciliar": {
+          "account_number": "1012",
+          "Cuenta Transitoria Bancaria": {
+            "account_type": "Current Asset",
+            "account_number": "101201"
+          },
+          "Cobros en Tránsito por Conciliar": {
+            "account_type": "Current Asset",
+            "account_number": "101202"
+          },
+          "Pagos en Tránsito por Conciliar": {
+            "account_type": "Current Asset",
+            "account_number": "101203"
+          }
+        },
+        "Fondos en Tránsito": {
+          "account_number": "1013",
+          "Transferencias Internas de Liquidez": {
+            "account_type": "Current Asset",
+            "account_number": "101301"
+          }
+        },
+        "Bancos e Instituciones Financieras": {
+          "account_number": "1014",
+          "Banco Cuenta Corriente (Bs)": {
+            "account_type": "Bank",
+            "account_number": "101401"
+          },
+          "Cobros por Liquidar (Bs)": {
+            "account_type": "Bank",
+            "account_number": "101406"
+          },
+          "Banco Cuenta Corriente (USD)": {
+            "account_currency": "USD",
+            "account_type": "Bank",
+            "account_number": "101407"
+          },
+          "Banco Cuenta Corriente 2 (Bs)": {
+            "account_type": "Bank",
+            "account_number": "101408"
+          }
+        },
+        "Efectivo en Caja": {
+          "account_number": "1015",
+          "Efectivo en Divisas (USD)": {
+            "account_currency": "USD",
+            "account_type": "Cash",
+            "account_number": "101501"
+          },
+          "Efectivo en Bolívares (Bs)": {
+            "account_type": "Cash",
+            "account_number": "101502"
+          },
+          "Caja Chica": {
+            "account_type": "Cash",
+            "account_number": "101503"
+          }
+        }
+      },
+      "Activo Exigible": {
+        "account_number": "11",
+        "Cuentas por Cobrar Comerciales": {
+          "account_number": "1101",
+          "Cuentas por Cobrar Clientes": {
+            "account_type": "Receivable",
+            "account_number": "110101"
+          },
+          "Cuentas por Cobrar Punto de Venta": {
+            "account_type": "Receivable",
+            "account_number": "110102"
+          },
+          "Efectos por Cobrar": {
+            "account_type": "Receivable",
+            "account_number": "110103"
+          },
+          "Provisión para Cuentas Incobrables": {
+            "account_type": "Current Asset",
+            "account_number": "110104"
+          }
+        },
+        "Otras Cuentas por Cobrar": {
+          "account_number": "1102",
+          "Anticipos a Proveedores": {
+            "account_type": "Current Asset",
+            "account_number": "110201"
+          },
+          "Cuentas por Cobrar Empleados": {
+            "account_type": "Current Asset",
+            "account_number": "110202"
+          },
+          "Cuentas por Cobrar Accionistas y Relacionadas": {
+            "account_type": "Current Asset",
+            "account_number": "110203"
+          },
+          "Otras Cuentas por Cobrar": {
+            "account_type": "Current Asset",
+            "account_number": "110204"
+          }
+        },
+        "Créditos y Anticipos Fiscales": {
+          "account_number": "1103",
+          "IVA Crédito Fiscal": {
+            "account_type": "Tax",
+            "account_number": "110301"
+          },
+          "Retenciones de IVA Recibidas de Clientes": {
+            "account_type": "Tax",
+            "account_number": "110302"
+          },
+          "ISLR Retenido por Clientes": {
+            "account_type": "Tax",
+            "account_number": "110303"
+          },
+          "Anticipos Pagados de ISLR": {
+            "account_type": "Tax",
+            "account_number": "110304"
+          },
+          "Otros Créditos Fiscales": {
+            "account_type": "Tax",
+            "account_number": "110305"
+          },
+          "IVA Crédito Fiscal - Alícuota Adicional": {
+            "account_type": "Tax",
+            "account_number": "110306"
+          }
+        }
+      },
+      "Inventarios": {
+        "account_number": "12",
+        "Inventarios": {
+          "account_number": "1201",
+          "Inventarios": {
+            "account_type": "Stock",
+            "account_number": "120101"
+          }
+        },
+        "Cuentas Transitorias de Inventario": {
+          "account_number": "1205",
+          "Costos de Producción en Proceso": {
+            "account_type": "Current Asset",
+            "account_number": "120503"
+          }
+        }
+      },
+      "Pagos Anticipados": {
+        "account_number": "13",
+        "Gastos Pagados por Anticipado": {
+          "account_number": "1301",
+          "Gastos Pagados por Anticipado": {
+            "account_type": "Current Asset",
+            "account_number": "130101"
+          },
+          "Gastos Diferidos": {
+            "account_type": "Current Asset",
+            "account_number": "130102"
+          }
+        }
+      },
+      "Propiedad, Planta y Equipo": {
+        "account_number": "15",
+        "Propiedad, Planta y Equipo al Costo": {
+          "account_number": "1501",
+          "Terrenos": {
+            "account_type": "Fixed Asset",
+            "account_number": "150101"
+          },
+          "Edificaciones": {
+            "account_type": "Fixed Asset",
+            "account_number": "150102"
+          },
+          "Mejoras a Propiedades Arrendadas": {
+            "account_type": "Fixed Asset",
+            "account_number": "150103"
+          },
+          "Maquinaria y Equipos": {
+            "account_type": "Fixed Asset",
+            "account_number": "150104"
+          },
+          "Mobiliario y Enseres": {
+            "account_type": "Fixed Asset",
+            "account_number": "150105"
+          },
+          "Equipos de Computación y Comunicación": {
+            "account_type": "Fixed Asset",
+            "account_number": "150106"
+          },
+          "Vehículos": {
+            "account_type": "Fixed Asset",
+            "account_number": "150107"
+          },
+          "Construcciones y Montajes en Proceso": {
+            "account_type": "Capital Work in Progress",
+            "account_number": "150108"
+          }
+        },
+        "Depreciación Acumulada": {
+          "account_number": "1502",
+          "Depreciación Acumulada Edificaciones": {
+            "account_type": "Accumulated Depreciation",
+            "account_number": "150201"
+          },
+          "Depreciación Acumulada Mejoras a Propiedades Arrendadas": {
+            "account_type": "Accumulated Depreciation",
+            "account_number": "150202"
+          },
+          "Depreciación Acumulada Maquinaria y Equipos": {
+            "account_type": "Accumulated Depreciation",
+            "account_number": "150203"
+          },
+          "Depreciación Acumulada Mobiliario y Enseres": {
+            "account_type": "Accumulated Depreciation",
+            "account_number": "150204"
+          },
+          "Depreciación Acumulada Equipos de Computación y Comunicación": {
+            "account_type": "Accumulated Depreciation",
+            "account_number": "150205"
+          },
+          "Depreciación Acumulada Vehículos": {
+            "account_type": "Accumulated Depreciation",
+            "account_number": "150206"
+          }
+        }
+      },
+      "Intangibles": {
+        "account_number": "16",
+        "Activos Intangibles": {
+          "account_number": "1601",
+          "Software y Licencias Adquiridas": {
+            "account_number": "160101"
+          },
+          "Amortización Acumulada de Intangibles": {
+            "account_number": "160102"
+          }
+        }
+      },
+      "Otros Activos No Corrientes": {
+        "account_number": "17",
+        "Otros Activos No Corrientes": {
+          "account_number": "1701",
+          "Fideicomiso de Prestaciones Sociales": {
+            "account_number": "170101"
+          },
+          "Depósitos en Garantía": {
+            "account_number": "170102"
+          }
+        }
+      },
+      "Cuentas Temporales": {
+        "account_number": "18",
+        "Apertura y Cuentas Transitorias": {
+          "account_number": "1801",
+          "Cuenta Temporal de Apertura": {
+            "account_type": "Temporary",
+            "account_number": "180101"
+          }
+        }
+      }
+    },
+    "PASIVO": {
+      "root_type": "Liability",
+      "account_number": "2",
+      "Pasivo Corriente": {
+        "account_number": "21",
+        "Cuentas por Pagar Comerciales": {
+          "account_number": "2101",
+          "Cuentas por Pagar Proveedores": {
+            "account_type": "Payable",
+            "account_number": "210101"
+          },
+          "Efectos por Pagar": {
+            "account_type": "Current Liability",
+            "account_number": "210103"
+          }
+        },
+        "Anticipos de Clientes": {
+          "account_number": "2102",
+          "Anticipos Recibidos de Clientes": {
+            "account_type": "Current Liability",
+            "account_number": "210201"
+          }
+        },
+        "Obligaciones Fiscales — IVA e IGTF": {
+          "account_number": "2103",
+          "IVA Débito Fiscal": {
+            "account_type": "Tax",
+            "account_number": "210301"
+          },
+          "IVA por Pagar (Cuota Tributaria)": {
+            "account_type": "Tax",
+            "account_number": "210302"
+          },
+          "Retenciones de IVA por Enterar": {
+            "account_type": "Tax",
+            "account_number": "210303"
+          },
+          "IGTF Percibido por Enterar": {
+            "account_type": "Tax",
+            "account_number": "210304"
+          },
+          "IVA Débito Fiscal - Alícuota Adicional": {
+            "account_type": "Tax",
+            "account_number": "210305"
+          }
+        },
+        "Obligaciones Fiscales — ISLR y Otros": {
+          "account_number": "2104",
+          "Retenciones de ISLR por Enterar": {
+            "account_type": "Current Liability",
+            "account_number": "210401"
+          },
+          "ISLR por Pagar": {
+            "account_type": "Current Liability",
+            "account_number": "210402"
+          },
+          "Impuesto Municipal por Pagar": {
+            "account_type": "Current Liability",
+            "account_number": "210403"
+          },
+          "Otros Impuestos y Contribuciones por Pagar": {
+            "account_type": "Current Liability",
+            "account_number": "210404"
+          }
+        },
+        "Obligaciones Laborales y Parafiscales": {
+          "account_number": "2105",
+          "Sueldos y Salarios por Pagar": {
+            "account_type": "Current Liability",
+            "account_number": "210501"
+          },
+          "Cesta Ticket por Pagar": {
+            "account_type": "Current Liability",
+            "account_number": "210502"
+          },
+          "IVSS por Pagar": {
+            "account_type": "Current Liability",
+            "account_number": "210503"
+          },
+          "FAOV por Pagar": {
+            "account_type": "Current Liability",
+            "account_number": "210504"
+          },
+          "RPE (Paro Forzoso) por Pagar": {
+            "account_type": "Current Liability",
+            "account_number": "210505"
+          },
+          "INCES por Pagar": {
+            "account_type": "Current Liability",
+            "account_number": "210506"
+          },
+          "Retención ISLR Empleados (AR-I) por Pagar": {
+            "account_type": "Current Liability",
+            "account_number": "210507"
+          },
+          "Liquidaciones por Pagar": {
+            "account_type": "Current Liability",
+            "account_number": "210508"
+          },
+          "Propinas y Porcentaje de Servicio por Pagar": {
+            "account_type": "Current Liability",
+            "account_number": "210509"
+          },
+          "Contribución Especial de Pensiones por Pagar": {
+            "account_type": "Current Liability",
+            "account_number": "210510"
+          }
+        },
+        "Provisiones Laborales Corrientes": {
+          "account_number": "2106",
+          "Provisión para Utilidades": {
+            "account_type": "Current Liability",
+            "account_number": "210601"
+          },
+          "Provisión para Vacaciones": {
+            "account_type": "Current Liability",
+            "account_number": "210602"
+          },
+          "Provisión para Bono Vacacional": {
+            "account_type": "Current Liability",
+            "account_number": "210603"
+          }
+        },
+        "Otras Cuentas por Pagar": {
+          "account_number": "2107",
+          "Cuentas por Pagar Accionistas y Relacionadas": {
+            "account_type": "Current Liability",
+            "account_number": "210701"
+          },
+          "Dividendos por Pagar": {
+            "account_type": "Current Liability",
+            "account_number": "210702"
+          },
+          "Tarjetas de Crédito por Pagar": {
+            "account_type": "Current Liability",
+            "account_number": "210703"
+          },
+          "Otras Cuentas por Pagar": {
+            "account_type": "Current Liability",
+            "account_number": "210704"
+          }
+        },
+        "Obligaciones Financieras a Corto Plazo": {
+          "account_number": "2108",
+          "Préstamos Bancarios a Corto Plazo": {
+            "account_type": "Current Liability",
+            "account_number": "210801"
+          },
+          "Porción Corriente de Préstamos a Largo Plazo": {
+            "account_type": "Current Liability",
+            "account_number": "210802"
+          }
+        },
+        "Cuentas de Enlace por Pagar": {
+          "account_number": "2109",
+          "Bienes Recibidos No Facturados": {
+            "account_type": "Stock Received But Not Billed",
+            "account_number": "210901"
+          },
+          "Activos Recibidos No Facturados": {
+            "account_type": "Asset Received But Not Billed",
+            "account_number": "210902"
+          },
+          "Ingresos Diferidos": {
+            "account_type": "Current Liability",
+            "account_number": "210903"
+          }
+        }
+      },
+      "Pasivo No Corriente": {
+        "account_number": "22",
+        "Provisiones Laborales a Largo Plazo (LOTTT)": {
+          "account_number": "2201",
+          "Provisión para Prestaciones Sociales (Garantía)": {
+            "account_type": "Liability",
+            "account_number": "220101"
+          },
+          "Provisión para Intereses sobre Prestaciones Sociales": {
+            "account_type": "Liability",
+            "account_number": "220102"
+          }
+        },
+        "Obligaciones Financieras a Largo Plazo": {
+          "account_number": "2202",
+          "Préstamos Bancarios a Largo Plazo": {
+            "account_type": "Liability",
+            "account_number": "220201"
+          },
+          "Cuentas por Pagar Accionistas a Largo Plazo": {
+            "account_type": "Liability",
+            "account_number": "220202"
+          }
+        }
+      }
+    },
+    "PATRIMONIO": {
+      "root_type": "Equity",
+      "account_number": "3",
+      "Capital": {
+        "account_number": "31",
+        "Capital": {
+          "account_number": "3101",
+          "Capital Social": {
+            "account_type": "Equity",
+            "account_number": "310101"
+          },
+          "Aportes por Capitalizar": {
+            "account_type": "Equity",
+            "account_number": "310102"
+          },
+          "Actualización del Capital": {
+            "account_type": "Equity",
+            "account_number": "310103"
+          }
+        }
+      },
+      "Reservas": {
+        "account_number": "32",
+        "Reservas": {
+          "account_number": "3201",
+          "Reserva Legal": {
+            "account_type": "Equity",
+            "account_number": "320101"
+          }
+        }
+      },
+      "Resultados": {
+        "account_number": "33",
+        "Resultados": {
+          "account_number": "3301",
+          "Resultados Acumulados": {
+            "account_type": "Equity",
+            "account_number": "330101"
+          },
+          "Resultado del Ejercicio": {
+            "account_type": "Equity",
+            "account_number": "330102"
+          },
+          "Resultados Acumulados por Exposición a la Inflación": {
+            "account_type": "Equity",
+            "account_number": "330103"
+          }
+        }
+      }
+    },
+    "INGRESOS": {
+      "root_type": "Income",
+      "account_number": "4",
+      "Ventas": {
+        "account_number": "41",
+        "Ventas": {
+          "account_number": "4101",
+          "Ventas de Bienes y Servicios": {
+            "account_type": "Income Account",
+            "account_number": "410101"
+          }
+        }
+      },
+      "Devoluciones y Descuentos": {
+        "account_number": "42",
+        "Devoluciones y Descuentos": {
+          "account_number": "4201",
+          "Devoluciones en Ventas": {
+            "account_type": "Income Account",
+            "account_number": "420101"
+          },
+          "Descuentos y Rebajas en Ventas": {
+            "account_type": "Income Account",
+            "account_number": "420102"
+          }
+        }
+      },
+      "Ingresos No Operacionales": {
+        "account_number": "43",
+        "Ingresos No Operacionales": {
+          "account_number": "4301",
+          "Diferencia en Cambio Positiva": {
+            "account_type": "Income Account",
+            "account_number": "430101"
+          },
+          "Intereses Ganados": {
+            "account_type": "Income Account",
+            "account_number": "430102"
+          },
+          "Sobrantes de Caja": {
+            "account_type": "Income Account",
+            "account_number": "430103"
+          },
+          "Descuentos por Pronto Pago Obtenidos": {
+            "account_type": "Income Account",
+            "account_number": "430104"
+          },
+          "Ganancia por Redondeo": {
+            "account_type": "Round Off",
+            "account_number": "430105"
+          },
+          "Otros Ingresos": {
+            "account_type": "Income Account",
+            "account_number": "430106"
+          }
+        }
+      }
+    },
+    "COSTOS": {
+      "root_type": "Expense",
+      "account_number": "5",
+      "Costo de Ventas": {
+        "account_number": "51",
+        "Costo de Ventas": {
+          "account_number": "5101",
+          "Costo de Ventas": {
+            "account_type": "Cost of Goods Sold",
+            "account_number": "510101"
+          },
+          "Costo de Empaques y Suministros": {
+            "account_type": "Cost of Goods Sold",
+            "account_number": "510104"
+          }
+        }
+      },
+      "Mermas": {
+        "account_number": "52",
+        "Mermas": {
+          "account_number": "5201",
+          "Mermas y Desperdicios": {
+            "account_type": "Cost of Goods Sold",
+            "account_number": "520101"
+          },
+          "Ajustes de Inventario": {
+            "account_type": "Stock Adjustment",
+            "account_number": "520102"
+          },
+          "Consumo Interno y Cortesías": {
+            "account_type": "Cost of Goods Sold",
+            "account_number": "520103"
+          }
+        }
+      },
+      "Variaciones": {
+        "account_number": "53",
+        "Variaciones": {
+          "account_number": "5301",
+          "Variación de Precios de Compra": {
+            "account_type": "Cost of Goods Sold",
+            "account_number": "530101"
+          },
+          "Variación de Costos de Producción": {
+            "account_type": "Cost of Goods Sold",
+            "account_number": "530102"
+          }
+        }
+      }
+    },
+    "GASTOS": {
+      "root_type": "Expense",
+      "account_number": "6",
+      "Gastos de Personal": {
+        "account_number": "61",
+        "Remuneraciones al Personal": {
+          "account_number": "6101",
+          "Sueldos y Salarios": {
+            "account_type": "Expense Account",
+            "account_number": "610101"
+          },
+          "Bono Nocturno": {
+            "account_type": "Expense Account",
+            "account_number": "610102"
+          },
+          "Horas Extras": {
+            "account_type": "Expense Account",
+            "account_number": "610103"
+          },
+          "Días Feriados y de Descanso Trabajados": {
+            "account_type": "Expense Account",
+            "account_number": "610104"
+          },
+          "Bonificaciones e Incentivos": {
+            "account_type": "Expense Account",
+            "account_number": "610105"
+          }
+        },
+        "Beneficios al Personal": {
+          "account_number": "6102",
+          "Cesta Ticket (Beneficio de Alimentación)": {
+            "account_type": "Expense Account",
+            "account_number": "610201"
+          },
+          "Uniformes y Dotación de Personal": {
+            "account_type": "Expense Account",
+            "account_number": "610202"
+          },
+          "Adiestramiento y Capacitación": {
+            "account_type": "Expense Account",
+            "account_number": "610203"
+          },
+          "Otros Beneficios al Personal": {
+            "account_type": "Expense Account",
+            "account_number": "610204"
+          }
+        },
+        "Aportes Patronales y Parafiscales": {
+          "account_number": "6103",
+          "Aporte Patronal IVSS": {
+            "account_type": "Expense Account",
+            "account_number": "610301"
+          },
+          "Aporte Patronal FAOV": {
+            "account_type": "Expense Account",
+            "account_number": "610302"
+          },
+          "Aporte Patronal RPE (Paro Forzoso)": {
+            "account_type": "Expense Account",
+            "account_number": "610303"
+          },
+          "Aporte Patronal INCES": {
+            "account_type": "Expense Account",
+            "account_number": "610304"
+          },
+          "Aporte Contribución Especial de Pensiones": {
+            "account_type": "Expense Account",
+            "account_number": "610305"
+          }
+        },
+        "Provisiones y Prestaciones Laborales": {
+          "account_number": "6104",
+          "Gasto por Prestaciones Sociales": {
+            "account_type": "Expense Account",
+            "account_number": "610401"
+          },
+          "Gasto por Intereses sobre Prestaciones Sociales": {
+            "account_type": "Expense Account",
+            "account_number": "610402"
+          },
+          "Gasto por Utilidades": {
+            "account_type": "Expense Account",
+            "account_number": "610403"
+          },
+          "Gasto por Vacaciones": {
+            "account_type": "Expense Account",
+            "account_number": "610404"
+          },
+          "Gasto por Bono Vacacional": {
+            "account_type": "Expense Account",
+            "account_number": "610405"
+          }
+        }
+      },
+      "Ocupación y Mantenimiento": {
+        "account_number": "62",
+        "Ocupación y Servicios Básicos": {
+          "account_number": "6201",
+          "Alquiler de Local": {
+            "account_type": "Expense Account",
+            "account_number": "620101"
+          },
+          "Condominio": {
+            "account_type": "Expense Account",
+            "account_number": "620102"
+          },
+          "Electricidad": {
+            "account_type": "Expense Account",
+            "account_number": "620103"
+          },
+          "Agua": {
+            "account_type": "Expense Account",
+            "account_number": "620104"
+          },
+          "Gas": {
+            "account_type": "Expense Account",
+            "account_number": "620105"
+          },
+          "Internet y Telefonía": {
+            "account_type": "Expense Account",
+            "account_number": "620106"
+          },
+          "Aseo Urbano y Manejo de Desechos": {
+            "account_type": "Expense Account",
+            "account_number": "620107"
+          },
+          "Vigilancia y Seguridad": {
+            "account_type": "Expense Account",
+            "account_number": "620108"
+          }
+        },
+        "Mantenimiento y Reparaciones": {
+          "account_number": "6202",
+          "Mantenimiento de Local e Instalaciones": {
+            "account_type": "Expense Account",
+            "account_number": "620201"
+          },
+          "Mantenimiento de Maquinaria y Equipos": {
+            "account_type": "Expense Account",
+            "account_number": "620202"
+          },
+          "Fumigación y Control de Plagas": {
+            "account_type": "Expense Account",
+            "account_number": "620203"
+          },
+          "Repuestos y Materiales de Mantenimiento": {
+            "account_type": "Expense Account",
+            "account_number": "620204"
+          }
+        }
+      },
+      "Mercadeo": {
+        "account_number": "63",
+        "Publicidad y Mercadeo": {
+          "account_number": "6301",
+          "Publicidad y Mercadeo": {
+            "account_type": "Expense Account",
+            "account_number": "630101"
+          },
+          "Promociones y Eventos": {
+            "account_type": "Expense Account",
+            "account_number": "630103"
+          }
+        }
+      },
+      "Servicios Profesionales": {
+        "account_number": "64",
+        "Servicios Profesionales y Contratados": {
+          "account_number": "6401",
+          "Honorarios Profesionales": {
+            "account_type": "Expense Account",
+            "account_number": "640101"
+          },
+          "Servicios Contratados a Terceros": {
+            "account_type": "Expense Account",
+            "account_number": "640102"
+          },
+          "Licencias, Software, Suscripciones y Afiliaciones": {
+            "account_type": "Expense Account",
+            "account_number": "640103"
+          },
+          "Gastos Legales y Notariales": {
+            "account_type": "Expense Account",
+            "account_number": "640104"
+          }
+        }
+      },
+      "Gastos Financieros": {
+        "account_number": "65",
+        "Gastos Financieros": {
+          "account_number": "6501",
+          "Comisiones Bancarias": {
+            "account_type": "Expense Account",
+            "account_number": "650101"
+          },
+          "Comisiones de Puntos de Venta y Pasarelas de Pago": {
+            "account_type": "Expense Account",
+            "account_number": "650102"
+          },
+          "Intereses y Gastos de Financiamiento": {
+            "account_type": "Expense Account",
+            "account_number": "650103"
+          },
+          "Diferencia en Cambio Negativa": {
+            "account_type": "Expense Account",
+            "account_number": "650104"
+          },
+          "Faltantes de Caja": {
+            "account_type": "Expense Account",
+            "account_number": "650105"
+          },
+          "Descuentos por Pronto Pago Otorgados": {
+            "account_type": "Expense Account",
+            "account_number": "650106"
+          },
+          "Pérdida por Redondeo": {
+            "account_type": "Round Off",
+            "account_number": "650107"
+          }
+        }
+      },
+      "Tributos": {
+        "account_number": "66",
+        "Impuestos y Contribuciones": {
+          "account_number": "6601",
+          "Gasto por IGTF": {
+            "account_type": "Expense Account",
+            "account_number": "660101"
+          },
+          "Impuesto Municipal (Patente de Industria y Comercio)": {
+            "account_type": "Expense Account",
+            "account_number": "660102"
+          },
+          "IVA Crédito Fiscal No Deducible": {
+            "account_type": "Expense Account",
+            "account_number": "660103"
+          },
+          "Otros Impuestos, Tasas y Contribuciones": {
+            "account_type": "Expense Account",
+            "account_number": "660104"
+          }
+        },
+        "Impuesto sobre la Renta": {
+          "account_number": "6602",
+          "Gasto de Impuesto sobre la Renta (ISLR)": {
+            "account_type": "Expense Account",
+            "account_number": "660201"
+          }
+        }
+      },
+      "Depreciación y Amortización": {
+        "account_number": "67",
+        "Depreciación, Amortización y Deterioro": {
+          "account_number": "6701",
+          "Gasto de Depreciación de Propiedad, Planta y Equipo": {
+            "account_type": "Depreciation",
+            "account_number": "670101"
+          },
+          "Gasto de Amortización de Intangibles": {
+            "account_type": "Depreciation",
+            "account_number": "670102"
+          },
+          "Gasto por Cuentas Incobrables": {
+            "account_type": "Expense Account",
+            "account_number": "670103"
+          }
+        }
+      },
+      "Otros Gastos": {
+        "account_number": "68",
+        "Gastos Generales de Operación": {
+          "account_number": "6801",
+          "Papelería y Artículos de Oficina": {
+            "account_type": "Expense Account",
+            "account_number": "680101"
+          },
+          "Artículos y Servicios de Limpieza": {
+            "account_type": "Expense Account",
+            "account_number": "680102"
+          },
+          "Gastos de Viaje y Representación": {
+            "account_type": "Expense Account",
+            "account_number": "680103"
+          },
+          "Transporte, Fletes y Encomiendas": {
+            "account_type": "Expense Account",
+            "account_number": "680104"
+          },
+          "Seguros": {
+            "account_type": "Expense Account",
+            "account_number": "680105"
+          },
+          "Otros Gastos Operativos": {
+            "account_type": "Expense Account",
+            "account_number": "680107"
+          }
+        },
+        "Multas, Sanciones y Donaciones": {
+          "account_number": "6802",
+          "Multas y Sanciones": {
+            "account_type": "Expense Account",
+            "account_number": "680201"
+          },
+          "Donaciones y Liberalidades": {
+            "account_type": "Expense Account",
+            "account_number": "680202"
+          }
+        },
+        "Valoración de Inventario y Ajustes": {
+          "account_number": "6803",
+          "Gastos Incluidos en la Valoración de Inventario": {
+            "account_type": "Expenses Included In Valuation",
+            "account_number": "680301"
+          },
+          "Gastos Incluidos en la Valoración de Activos": {
+            "account_type": "Expenses Included In Asset Valuation",
+            "account_number": "680302"
+          },
+          "Castigos y Bajas": {
+            "account_number": "680303"
+          },
+          "Ganancia/Pérdida en Disposición de Activos": {
+            "account_number": "680304"
+          }
+        }
+      }
+    }
+  }
+}

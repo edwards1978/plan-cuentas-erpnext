@@ -1,0 +1,34 @@
+Account Name,Parent Account,Account Number,Parent Account Number,Is Group,Account Type,Root Type,Account Currency
+ACTIVO,,1,,1,,Asset,VES
+Activo Corriente,1 - ACTIVO,11,,1,,,VES
+Efectivo y Equivalentes,11 - Activo Corriente,1101,,1,,,VES
+Caja,1101 - Efectivo y Equivalentes,110101,,0,Cash,,VES
+Banco,1101 - Efectivo y Equivalentes,110102,,0,Bank,,VES
+Cuentas por Cobrar,11 - Activo Corriente,1102,,1,,,VES
+Clientes,1102 - Cuentas por Cobrar,110201,,0,Receivable,,VES
+Inventario,11 - Activo Corriente,1103,,1,,,VES
+Mercancías,1103 - Inventario,110301,,0,Stock,,VES
+Activo No Corriente,1 - ACTIVO,12,,1,,,VES
+"Propiedad, Planta y Equipo",12 - Activo No Corriente,1201,,1,,,VES
+Maquinaria y Equipos,"1201 - Propiedad, Planta y Equipo",120101,,0,Fixed Asset,,VES
+Depreciación Acumulada,"1201 - Propiedad, Planta y Equipo",120102,,0,Accumulated Depreciation,,VES
+PASIVO,,2,,1,,Liability,VES
+Pasivo Corriente,2 - PASIVO,21,,1,,,VES
+Cuentas por Pagar,21 - Pasivo Corriente,2101,,1,,,VES
+Proveedores,2101 - Cuentas por Pagar,210101,,0,Payable,,VES
+Impuestos por Pagar,21 - Pasivo Corriente,2102,,1,,,VES
+IVA por Pagar,2102 - Impuestos por Pagar,210201,,0,Tax,,VES
+PATRIMONIO,,3,,1,,Equity,VES
+Capital Social,3 - PATRIMONIO,3101,,0,Equity,,VES
+Resultados Acumulados,3 - PATRIMONIO,3102,,0,Equity,,VES
+INGRESOS,,4,,1,,Income,VES
+Ingresos Operacionales,4 - INGRESOS,4101,,1,,,VES
+Ventas,4101 - Ingresos Operacionales,410101,,0,Income Account,,VES
+COSTOS Y GASTOS,,5,,1,,Expense,VES
+Costo de Ventas,5 - COSTOS Y GASTOS,5101,,1,,,VES
+Costo de Mercancía Vendida,5101 - Costo de Ventas,510101,,0,Cost of Goods Sold,,VES
+Gastos Operacionales,5 - COSTOS Y GASTOS,5201,,1,,,VES
+Sueldos y Salarios,5201 - Gastos Operacionales,520101,,0,Expense Account,,VES
+Depreciación,5201 - Gastos Operacionales,520102,,0,Depreciation,,VES
+Ajuste de Inventario,5201 - Gastos Operacionales,520103,,0,Stock Adjustment,,VES
+Redondeo,5201 - Gastos Operacionales,520104,,0,Round Off,,VES
